@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+seaborn
+torch
+torchvision
+tqdm
+mediapipe==0.10.9
+pyttsx3
+opencv-python
+scipy
+scikit-learn-intelex

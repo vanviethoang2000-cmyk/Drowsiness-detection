@@ -1,0 +1,53 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Output and Data folders (generated at runtime)
+train_output/
+test_output/
+voting_output/
+features/
+data/
+models/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Virtual Environment
+venv/
+env/
+.env
+.venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Model weights (too large for GitHub)
+*.joblib
+*.pkl
+*.pth
+*.h5
+*.onnx
+
+# Numpy data files (generated features)
+*.npy
+*.npz
+
+# CSV reports (generated at runtime)
+data_summary_report.csv
