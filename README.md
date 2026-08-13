@@ -75,7 +75,7 @@ Drowsiness Detection/
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/<your-username>/drowsiness-detection.git
+git clone https://github.com/vanviethoang2000-cmyk/Drowsiness-detection.git
 cd drowsiness-detection
 ```
 
@@ -179,4 +179,4 @@ python src/bone_final.py
 
 ## ✍️ Author
 
-- **[Your Name]** — [GitHub Profile](https://github.com/your-username)
+- **Van Viet Hoang** — [GitHub Profile](https://github.com/vanviethoang2000-cmyk)
